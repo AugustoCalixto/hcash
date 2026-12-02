@@ -3,6 +3,7 @@ import BenefitsSection from "@/components/benefits-section";
 import SalesCalculator from "@/components/calculator";
 import FeaturesSection from "@/components/features-section";
 import Footer from "@/components/footer";
+import HeroCrmSection from "@/components/hero-crm-section";
 import HeroSection from "@/components/hero-section";
 import HeroSystemSection from "@/components/hero-system-section";
 import MosaicGrid from "@/components/mosaic-grid";
@@ -29,6 +30,7 @@ export default function Home() {
                 <MosaicGrid />
                 <FeaturesSection />
                 <AboutSection />
+                <HeroCrmSection />
                 <Footer />
             </div>
         </>

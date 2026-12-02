@@ -6,6 +6,7 @@ import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
 import { heroSystemUrl } from '@/components/hero-system-section'
+import { heroCrmUrl } from '@/components/hero-crm-section'
 
 const navItems = [
     { name: 'Maquininhas', href: '/#maquininhas' },
@@ -13,6 +14,7 @@ const navItems = [
     { name: 'Simulador', href: '/#simulador' },
     { name: 'Sobre nós', href: '/sobre' },
     { name: 'Hero System', href: heroSystemUrl },
+    { name: 'Hero CRM', href: heroCrmUrl },
 ]
 
 export function Navbar() {
