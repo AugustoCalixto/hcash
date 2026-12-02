@@ -5,12 +5,14 @@ import Link from 'next/link'
 import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import Image from 'next/image'
+import { heroSystemUrl } from '@/components/hero-system-section'
 
 const navItems = [
     { name: 'Maquininhas', href: '/#maquininhas' },
     { name: 'Planos', href: '/#planos' },
     { name: 'Simulador', href: '/#simulador' },
     { name: 'Sobre nós', href: '/sobre' },
+    { name: 'Hero System', href: heroSystemUrl },
 ]
 
 export function Navbar() {

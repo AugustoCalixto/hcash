@@ -4,6 +4,7 @@ import SalesCalculator from "@/components/calculator";
 import FeaturesSection from "@/components/features-section";
 import Footer from "@/components/footer";
 import HeroSection from "@/components/hero-section";
+import HeroSystemSection from "@/components/hero-system-section";
 import MosaicGrid from "@/components/mosaic-grid";
 import PaymentMethods from "@/components/payment-methods";
 import PricingPlans from "@/components/pricing-plans";
@@ -27,6 +28,7 @@ export default function Home() {
                 <MosaicGrid />
                 <FeaturesSection />
                 <AboutSection />
+                <HeroSystemSection />
                 <Footer />
             </div>
         </>
