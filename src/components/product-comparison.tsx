@@ -20,7 +20,7 @@ export default function ProductComparison() {
   }
 
   const handleOrderProduct = (productName: string) => {
-    const whatsappNumber = "5585987005263"
+    const whatsappNumber = "5588996403238"
     const message = `Olá, gostaria de pedir a maquininha ${productName} com o plano ${selectedPlan}.`
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== 'undefined') {

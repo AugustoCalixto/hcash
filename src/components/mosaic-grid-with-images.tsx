@@ -84,7 +84,7 @@ const MosaicItem = ({
 
 export default function MosaicGridWithImages() {
   function openWhatsapp() {
-    const whatsappNumber = "5585987005263"
+    const whatsappNumber = "5588996403238"
     const message = "Olá, gostaria de falar com um atendente."
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== "undefined") {

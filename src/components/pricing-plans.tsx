@@ -10,7 +10,7 @@ export default function PricingPlans() {
   const [seeMore, setSeeMore] = useState(false)
 
   function openWhatsapp(plan: string) {
-    const whatsappNumber = "5585987005263" // Substitua pelo número de WhatsApp desejado
+    const whatsappNumber = "5588996403238" // Substitua pelo número de WhatsApp desejado
     const message = `Olá, gostaria de saber mais sobre o plano ${plan}!`
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== 'undefined') {

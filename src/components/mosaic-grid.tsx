@@ -94,7 +94,7 @@ const MosaicItem = ({
 
 export default function MosaicGrid() {
   function openWhatsapp(message: string) {
-    const whatsappNumber = "5585987005263"
+    const whatsappNumber = "5588996403238"
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== "undefined") {
       window.open(url, "_blank")

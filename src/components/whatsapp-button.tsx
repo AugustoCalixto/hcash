@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 
 export default function WhatsAppButton() {
   const handleWhatsAppClick = () => {
-    const whatsappNumber = "5585987005263";
+    const whatsappNumber = "5588996403238";
     const message = "Olá! Tenho interesse nos produtos da Hero Cash.";
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank");

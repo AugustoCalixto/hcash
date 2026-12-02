@@ -12,7 +12,7 @@ export default function ProductShowcase() {
   }
 
   function openWhatsapp(productName: string) {
-    const whatsappNumber = "5585987005263"
+    const whatsappNumber = "5588996403238"
     const message = `Olá, gostaria de saber mais sobre a maquininha ${productName}!`
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== 'undefined') {

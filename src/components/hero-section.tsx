@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button"
 
 export default function HeroSection() {
   function openWhatsapp() {
-    const whatsappNumber = "5585987005263" // Substitua pelo número de WhatsApp desejado
+    const whatsappNumber = "5588996403238" // Substitua pelo número de WhatsApp desejado
     const message = "Olá, gostaria de saber mais sobre a maquininha Hero Cash!"
     const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
     if (typeof window !== 'undefined') {

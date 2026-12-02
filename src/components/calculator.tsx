@@ -15,7 +15,7 @@ export default function SalesCalculator() {
     )
 
     function openWhatsapp() {
-        const whatsappNumber = "5585987005263" // Substitua pelo número de WhatsApp desejado
+        const whatsappNumber = "5588996403238" // Substitua pelo número de WhatsApp desejado
         const message = "Olá, gostaria de saber mais sobre as taxas e planos da HeroCash para vendas parceladas. Poderia me ajudar?"
         const url = `https://api.whatsapp.com/send?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`
         if (typeof window !== 'undefined') {
