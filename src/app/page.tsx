@@ -25,10 +25,10 @@ export default function Home() {
                 <SalesCalculator />
                 <ProductComparison />
                 <TestimonialsSection />
+                <HeroSystemSection />
                 <MosaicGrid />
                 <FeaturesSection />
                 <AboutSection />
-                <HeroSystemSection />
                 <Footer />
             </div>
         </>
